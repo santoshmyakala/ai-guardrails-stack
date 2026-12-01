@@ -13,7 +13,7 @@ dependencies = [
   "pydantic==2.14.4",
   "jsonschema==4.26.0",
   "prometheus-client==0.26.0",
-  "pyyaml==6.0.3",
+  "pyyaml==6.0.4",
 ]
 
 [project.optional-dependencies]
