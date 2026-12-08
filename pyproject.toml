@@ -8,7 +8,7 @@ license = "GPL-3.0-only"
 authors = [{ name = "Santoshkumar Myakala" }]
 dependencies = [
   "fastapi==0.165.0",
-  "uvicorn==0.54.0",
+  "uvicorn==0.55.0",
   "httpx==0.28.1",
   "pydantic==2.14.4",
   "jsonschema==4.26.0",
