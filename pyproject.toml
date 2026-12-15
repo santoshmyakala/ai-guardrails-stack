@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = "GPL-3.0-only"
 authors = [{ name = "Santoshkumar Myakala" }]
 dependencies = [
-  "fastapi==0.165.0",
+  "fastapi==0.165.2",
   "uvicorn==0.54.0",
   "httpx==0.28.1",
   "pydantic==2.14.4",
